@@ -58,6 +58,7 @@ def panel(name: str, eps: int, c_m: float) -> tuple[dict, dict]:
         "peak_option_value_U_minus_h": float(ou.max()),
         "peak_option_value_x1e4": 1e4 * float(ou.max()),
         "v_at_peak": float(v[ou.argmax()]),
+        "option_value_at_plot_edge_x1e4": 1e4 * float(np.interp(c.EXP3_PLOT_EDGE_VOL ** 2, v, ou)),
         "peak_U_minus_max_h0_x1e4": 1e4 * float(np.max(u - np.maximum(h, 0.0))),
         "b_star_pde": b_pde,
         "b_star_pde_minus_closed_form": b_pde - sol.b,

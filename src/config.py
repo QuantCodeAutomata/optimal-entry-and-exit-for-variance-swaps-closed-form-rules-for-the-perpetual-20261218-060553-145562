@@ -55,6 +55,7 @@ EXP2_AB_PATHS = 40_000  # Monte Carlo paths for the accrued-variance independenc
 # ----------------------------------------------------------------- exp_3
 EXP3_PDE_NV = 4000  # grid nodes for the stationary VI cross-check (paper does not specify)
 EXP3_PDE_VMAX = 0.5  # truncation, variance units (paper does not specify)
+EXP3_PLOT_EDGE_VOL = 0.35  # right edge of the Figure 1 horizontal axis, instantaneous volatility (Figure 1 table, 35%)
 
 # ----------------------------------------------------------------- exp_4
 EXP4_CARRIES_BP = (200.0, 300.0)  # carrying charges of the cross-check, bp variance per year (Section 7.2)

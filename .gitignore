@@ -1,6 +1,5 @@
 .pytest_cache/
 __pycache__/
-*.pyc
 *.parquet
 *.feather
 *.arrow
@@ -9,5 +8,5 @@ __pycache__/
 *.npz
 *.h5
 *.html
-.env
 data/cache/
+.env
