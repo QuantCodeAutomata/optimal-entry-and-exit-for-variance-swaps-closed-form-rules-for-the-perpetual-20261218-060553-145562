@@ -38,7 +38,7 @@ bash reproduce.sh                         # tests plus every experiment
 | 2 | `python -m exp.exp2` | Propositions 3.1, 4.1, 4.3, Table 1 |
 | 3 | `python -m exp.exp3` | Section 6, Figure 1 |
 | 4 | `python -m exp.exp4` | Section 7.2, equations (51)-(53) |
-| 5 | `python -m exp.exp5` | Propositions 7.1, 7.6, 7.13, Figure 2, Table 2 (about 11 minutes) |
+| 5 | `python -m exp.exp5` | Propositions 7.1, 7.6, 7.13, Figure 2, Table 2 |
 | 6 | `python -m exp.exp6` | Theorem 7.10, Remarks 7.11-7.12 |
 | 7 | `python -m exp.exp7` | Proposition 7.14, Table 3 |
 | 8 | `python -m exp.exp8` | Section 8.3, Figure 3 (paper's grids up to 4000 x 3200) |

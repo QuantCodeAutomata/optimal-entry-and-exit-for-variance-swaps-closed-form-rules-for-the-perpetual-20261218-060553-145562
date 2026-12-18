@@ -16,7 +16,7 @@ All data are model-generated; no market-data API is used, so there is no `data/d
 pip install -r requirements.txt
 python -m pytest -m "not market_data"   # full suite (no test needs market data)
 python -m exp.exp1 --full               # paper configuration of Experiment 1 (10^6 paths); default is 2*10^5
-python -m exp.exp2                      # likewise exp3 ... exp9 (exp5 takes about 11 minutes)
+python -m exp.exp2                      # likewise exp3 ... exp9
 bash reproduce.sh                       # tests and every experiment
 ```
 

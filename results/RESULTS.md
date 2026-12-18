@@ -24,7 +24,7 @@ An anticipating rule (argmax of M over the path, not a stopping time) gives a pa
 | A Phi = eps*lambda*g_Q v + (s - c_m) (Prop. 4.1) | exact | sympy residual 0; max abs finite-difference error 9.9e-10 | reproduced |
 | A Phi(t, v_c(t)) = 0 (Def. 4.2) | exact | max abs 0 | reproduced |
 | Strike-free carry and PDE (Prop. 3.1 / Section 4) | independent of Sigma | max change across strikes 1.8e-11 | reproduced |
-| Value minus eps*A independent of A (Prop. 3.1) | independent | constant across A_0 in {0, 0.05, 0.1} (`exp2_accrued_variance_independence.csv`) | reproduced |
+| Value minus eps*A independent of A (Prop. 3.1) | independent | value minus eps*A_0 identical across A_0 in {0, 0.05, 0.1} (long -1.72e-3, short -1.54e-3); the best-shift search gives the same optimal shift for every A_0 (`exp2_accrued_variance_independence.csv`) | reproduced |
 | Containment of the exercise region (Prop. 4.3) | holds | 0 violations in all 8 regimes (`exp2_boundary_vs_myopic.csv`, `exp2_regimes.csv`) | reproduced |
 | Four regimes of Table 1, immediate stop when eps*lambda<0 and s<=c_m | as stated | numerical exercise side matches theory in all 8 configurations | reproduced |
 
