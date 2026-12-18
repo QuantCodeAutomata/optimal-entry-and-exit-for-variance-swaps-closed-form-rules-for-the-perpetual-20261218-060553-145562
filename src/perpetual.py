@@ -131,14 +131,23 @@ def stationary_ppf(p: Heston, q):
     return stats.gamma.ppf(q, a=p.nu, scale=1.0 / p.varsigma)
 
 
+class ThresholdOverflow(ValueError):
+    """The smooth-pasting root lies beyond the range where F, G are representable in double precision (v far above any
+    stationary-law quantile), so the threshold is unreachable for practical purposes."""
+
+
 def _expand_root(fun, lo: float, hi: float, grow: float = 2.0, max_iter: int = 80) -> float:
     """Brent root of fun on [lo, hi]; expands hi until a sign change is found."""
     flo = fun(lo)
     fhi = fun(hi)
+    if not (np.isfinite(flo) and np.isfinite(fhi)):
+        raise ThresholdOverflow("smooth-pasting function overflows at the initial bracket")
     n = 0
     while np.sign(flo) == np.sign(fhi) and n < max_iter:
         hi *= grow
         fhi = fun(hi)
+        if not np.isfinite(fhi):
+            raise ThresholdOverflow("smooth-pasting function overflows before a sign change")
         n += 1
     if np.sign(flo) == np.sign(fhi):
         raise ValueError("no sign change found while bracketing the smooth-pasting root")
@@ -176,6 +185,7 @@ def solve_exit(p: Heston, alpha: float, beta: float, c_m: float, s_bar: float) -
     if h~(0) > 0, otherwise U = 0 (empty exercise region).
     """
     if beta > 0:
+        # h~ is delta-superharmonic iff kappa_P theta_P beta <= delta alpha, i.e. c_m >= delta s_bar (the c1 terms cancel)
         if c_m >= p.delta * s_bar:
             return ExitSolution("immediate", None, alpha, beta)
         fun = lambda b: beta * F(p, b) - (alpha + beta * b) * dF(p, b)
@@ -258,7 +268,7 @@ def solve_entry(p: Heston, sol: ExitSolution, s_bar: float, s_bar_e: float, c_m:
             return EntrySolution("at_once", None)
         return EntrySolution("upper", float(_expand_root(fun, tiny, 1e-3)))
     if sol.beta > 0:
-        if c_m >= -p.delta * s_bar_e or sol.case != "threshold_lower":
+        if sol.case != "threshold_lower":
             return EntrySolution("never", None)
         rho0 = float(entry_obstacle(p, sol, k, 1e-12))
         if rho0 <= 0.0:

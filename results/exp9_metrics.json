@@ -1,0 +1,57 @@
+{
+  "lambda_zero_checks": {
+    "c1=-0.1,cm=40.0": {
+      "beta_minus_c1_over_delta_plus_kappa_P": 0.0,
+      "alpha_minus_formula": -8.673617379884035e-19,
+      "max_abs_diff_long_vs_short_thresholds": 0.0
+    },
+    "c1=-0.2,cm=80.0": {
+      "beta_minus_c1_over_delta_plus_kappa_P": 0.0,
+      "alpha_minus_formula": 0.0,
+      "max_abs_diff_long_vs_short_thresholds": 0.0
+    },
+    "c1=-0.3,cm=120.0": {
+      "beta_minus_c1_over_delta_plus_kappa_P": 0.0,
+      "alpha_minus_formula": -3.469446951953614e-18,
+      "max_abs_diff_long_vs_short_thresholds": 0.0
+    },
+    "c1=-0.5,cm=240.0": {
+      "beta_minus_c1_over_delta_plus_kappa_P": 0.0,
+      "alpha_minus_formula": 0.0,
+      "max_abs_diff_long_vs_short_thresholds": 0.0
+    },
+    "c1=0.2,cm=-80.0": {
+      "beta_minus_c1_over_delta_plus_kappa_P": 0.0,
+      "alpha_minus_formula": -1.734723475976807e-18,
+      "max_abs_diff_long_vs_short_thresholds": 0.0
+    },
+    "c1=0.3,cm=-120.0": {
+      "beta_minus_c1_over_delta_plus_kappa_P": 0.0,
+      "alpha_minus_formula": -3.469446951953614e-18,
+      "max_abs_diff_long_vs_short_thresholds": 0.0
+    }
+  },
+  "mean_times": {
+    "c1=-0.5,cm=240.0": {
+      "mean_entry_years": 3.560322675879062,
+      "mean_holding_years": 1.1969951016346254,
+      "mc_entry_years": 3.8054386,
+      "mc_holding_years": 1.2167866000000003,
+      "mc_censored": 0.0,
+      "paper_entry_years": 3.6,
+      "paper_holding_years": 1.2
+    },
+    "c1=0.3,cm=-120.0": {
+      "mean_entry_years": 1.4040814882400414,
+      "mean_holding_years": 3.8354579307366867,
+      "mc_entry_years": 1.505843,
+      "mc_holding_years": 4.0870492,
+      "mc_censored": 0.0,
+      "paper_entry_years": 1.4,
+      "paper_holding_years": 3.8
+    }
+  },
+  "beta_sign_flip_slope": 0.32301547678482273,
+  "stationary_shape_nu_physical": 2.8410300839240676,
+  "carry_at_median_c1_0.323_bp": 116.68634689338099
+}

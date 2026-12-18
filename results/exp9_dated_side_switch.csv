@@ -1,0 +1,8 @@
+eps,lambda,c1,c1_over_eps_lambda,g_Q_0,same_sign,switch_expected,t_star_formula,t_star_numeric_sign_change,switches_numerically
+-1,-0.15,0.03,0.2,0.43233236,True,True,0.74458719,0.7445,True
+-1,-0.15,0.1,0.66666667,0.43233236,True,False,,,False
+-1,-0.15,0.2,1.3333333,0.43233236,True,False,,,False
+-1,-0.15,-0.1,-0.66666667,0.43233236,False,False,,,False
+1,-0.15,-0.05,0.33333333,0.43233236,True,True,0.45069386,0.4505,True
+1,-0.15,-0.2,1.3333333,0.43233236,True,False,,,False
+1,-0.15,0.1,-0.66666667,0.43233236,False,False,,,False
