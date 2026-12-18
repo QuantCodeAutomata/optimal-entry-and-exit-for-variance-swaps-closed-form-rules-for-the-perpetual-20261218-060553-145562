@@ -1,0 +1,22 @@
+{
+  "counterexample_b_c0": -0.26515335024087416,
+  "paper_b_c0": -0.265,
+  "counterexample_b_c02": -0.22593263708759262,
+  "paper_b_c02": -0.226,
+  "counterexample_d_c0": 0.2103791016921484,
+  "paper_d_c0": 0.21,
+  "counterexample_d_c02": 0.1991391010214337,
+  "paper_d_c02": 0.199,
+  "ln2_over_theta": 0.6931471805599453,
+  "band_below_ln2_all_charges": true,
+  "counterexample_b_increasing_d_decreasing": true,
+  "criterion_57_sign_agrees_counterexample": true,
+  "monotone_ell_b_and_d_increasing": true,
+  "criterion_57_sign_agrees_monotone": true,
+  "reflected_ell_b_and_d_decreasing": true,
+  "max_abs_err_drho_dc_plus_T_b": 1.131410382049225e-10,
+  "remark_7_12_db_ds_exit": -0.09808729768967515,
+  "remark_7_12_dd_ds_exit": 0.13004809395339434,
+  "remark_7_12_db_ds_entry": 0.0,
+  "remark_7_12_dd_ds_entry": 0.10209290454005203
+}

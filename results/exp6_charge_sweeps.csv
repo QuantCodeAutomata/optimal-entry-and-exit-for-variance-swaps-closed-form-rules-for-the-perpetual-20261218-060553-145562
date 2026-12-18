@@ -1,0 +1,11 @@
+case,c,b,d,d_minus_b,db_dc,dd_dc,criterion_T_b_over_F_prime,sign_dd_dc_equals_minus_sign_criterion,band_below_ln2_over_theta
+counterexample (Remark 7.11),0,-0.26515335,0.2103791,0.47553245,0.1999998,-0.048670637,0.39396971,True,True
+counterexample (Remark 7.11),0.05,-0.25520302,0.20785495,0.46305797,0.1980198,-0.052317956,0.42031685,True,True
+counterexample (Remark 7.11),0.1,-0.24535072,0.20514502,0.45049574,0.19607843,-0.056103016,0.44737896,True,True
+counterexample (Remark 7.11),0.15,-0.23559455,0.20224223,0.43783678,0.19417476,-0.060033488,0.47520901,True,True
+counterexample (Remark 7.11),0.2,-0.22593264,0.1991391,0.42507174,0.19230769,-0.064117992,0.50386421,True,True
+monotone ell(x)=x,0,-1,0.60202302,1.602023,1,1,-0.653982,True,False
+monotone ell(x)=x,0.05,-0.95,0.65202302,1.602023,1,1,-0.62208692,True,False
+monotone ell(x)=x,0.1,-0.9,0.70202302,1.602023,1,1,-0.59174739,True,False
+monotone ell(x)=x,0.15,-0.85,0.75202302,1.602023,1,1,-0.56288753,True,False
+monotone ell(x)=x,0.2,-0.8,0.80202302,1.602023,1,1,-0.53543518,True,False

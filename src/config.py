@@ -106,3 +106,5 @@ EXP1_A_LEVEL = 0.03  # accrued-variance level of the hitting rule tau = inf{t: A
 EXP1_HI_MULT = 1.2  # upper hitting rule v > mult * theta_Q (not specified in the paper)
 EXP1_LO_MULT = 0.8  # lower hitting rule v < mult * theta_Q (not specified in the paper)
 EXP1_CHUNK = 50_000  # paths per simulation chunk (memory)
+EXP6_BREAKS = (0.0, 0.3)  # breakpoints of the piecewise payoff rate of the Brownian counterexample, Remark 7.11
+EXP6_VALUES = (-5.0, 5.0, 0.3)  # payoff rate ell on (-inf, 0), (0, 0.3), (0.3, inf), Remark 7.11
