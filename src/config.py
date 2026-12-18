@@ -66,6 +66,9 @@ EXP5_CARRY_GRID_BP = 10.0  # grid step of holding costs, bp (Table 2)
 EXP5_CARRY_MAX_BP = 600.0  # largest holding cost swept, bp (paper does not specify)
 EXP5_PREMIA = (0.6, 1.04, 1.8, 2.4, 2.9, 3.8, 4.3)  # premia in vol points, Figure 2
 EXP5_PREMIUM_GRID_STEP = 0.05  # premium grid for window edges, vol points (paper does not specify)
+EXP5_GRID_OFFSET_BP = 5.0  # offset of the ten-basis-point holding-cost grid in Table 2 (grid 5, 15, ..., 135, 145; inferred from the reported charges)
+EXP5_FINE_GRID_BP = 1.0  # fine holding-cost grid for window edges, bp (paper does not specify)
+EXP5_PREMIUM_MAX = 6.0  # largest premium swept for Figure 2, vol points (paper does not specify)
 EXP5_DELTAS = (1.0, 0.5, 0.25, 0.125, 0.0625, 0.03125)  # Table 2: expected lives 1..32 years
 
 # ----------------------------------------------------------------- exp_6
