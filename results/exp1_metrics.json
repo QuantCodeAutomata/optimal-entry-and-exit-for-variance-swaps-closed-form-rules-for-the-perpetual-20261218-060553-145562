@@ -1,0 +1,14 @@
+{
+  "Q_max_abs_z_martingale": 1.1592930185184558,
+  "Q_max_abs_z_stopping_times": 1.4733359583072205,
+  "Q_spread_across_stopping_times": 2.5460205356467576e-05,
+  "Q_max_se": 1.6657825195008807e-05,
+  "P_spread_across_stopping_times": 0.0018000289316834786,
+  "P_E_M_T_minus_M_0": -0.0018000289316834786,
+  "Q_anticipating_excess_over_Pi0": 0.013220658431007596,
+  "Q_max_pathwise_identity_error": 0.0,
+  "Q_n_paths": 1000000,
+  "Q_M_0": 4.26774794993329e-05,
+  "Q_Pi_T_0": 4.26774794993329e-05,
+  "peak_rss_mib": 366.796875
+}

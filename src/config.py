@@ -99,3 +99,7 @@ EXP9_SLOPES = (0.0, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.50, 0.70)  # c_1 sweep
 EXP9_MC_PATHS = 20_000  # paths for mean entry / holding times (paper does not specify)
 EXP9_MC_DT = 1.0 / 252.0  # time step for the threshold-rule simulation, years (paper does not specify)
 EXP9_SEED = 2024  # RNG seed (paper does not specify)
+EXP1_A_LEVEL = 0.03  # accrued-variance level of the hitting rule tau = inf{t: A_t > level}, variance-years (not specified in the paper)
+EXP1_HI_MULT = 1.2  # upper hitting rule v > mult * theta_Q (not specified in the paper)
+EXP1_LO_MULT = 0.8  # lower hitting rule v < mult * theta_Q (not specified in the paper)
+EXP1_CHUNK = 50_000  # paths per simulation chunk (memory)

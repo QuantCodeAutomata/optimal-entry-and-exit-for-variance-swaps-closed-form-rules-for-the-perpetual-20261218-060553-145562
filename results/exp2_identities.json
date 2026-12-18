@@ -1,0 +1,6 @@
+{
+  "symbolic_residual": "0",
+  "max_abs_fd_minus_closed_form": 9.928112260255972e-10,
+  "max_abs_carry_at_myopic_level": 0.0,
+  "max_abs_carry_change_across_strikes": 1.7605250590690957e-11
+}

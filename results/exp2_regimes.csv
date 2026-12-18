@@ -1,0 +1,9 @@
+eps,lambda,c_m,eps_lambda_sign,s_minus_c_m_sign,carry_negative_everywhere,carry_positive_everywhere,theory_exercise_side,numerical_exercise_side_t0,immediate_stop_numerical,theory_immediate,containment_violations,max_value_u0
+1,-0.15,0,-1,1,False,False,upper,upper,False,False,0,0.0011133921
+1,-0.15,0.004,-1,-1,True,False,all,all,True,True,0,0
+1,0.15,0,1,1,False,True,none,none,False,False,0,0.016875628
+1,0.15,0.004,1,-1,False,False,lower,lower,False,False,0,0.012989315
+-1,-0.15,0,1,1,False,True,none,none,False,False,0,0.015726232
+-1,-0.15,0.004,1,-1,False,False,lower,lower,False,False,0,0.01186895
+-1,0.15,0,-1,1,False,False,upper,upper,False,False,0,0.001061435
+-1,0.15,0.004,-1,-1,True,False,all,all,True,True,0,0
