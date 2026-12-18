@@ -1,0 +1,9 @@
+abs_lambda,long_inception_trigger_strike_vol_pct,long_exercise_region_at_v0,long_option_value_vol_points,long_exercise_region_empty_at_inception,short_inception_trigger_strike_vol_pct,short_exercise_region_at_v0,short_option_value_vol_points,short_exercise_region_empty_at_inception
+0.5,17.820983,True,0.63231091,False,,False,,True
+0.4,18.331134,True,0.85399388,False,,False,,True
+0.3,19.325557,True,1.3779363,False,,False,,True
+0.25,20.260568,True,1.9452617,False,16.085225,False,2.230081,False
+0.2,21.546855,False,2.6934619,False,16.735991,False,2.1174026,False
+0.15,23.682898,False,3.9652977,False,17.714833,False,2.0027676,False
+0.1,27.426271,False,6.0849857,False,19.515308,False,1.8259765,False
+0.05,36.549889,False,10.948123,False,24.211251,True,1.390515,False

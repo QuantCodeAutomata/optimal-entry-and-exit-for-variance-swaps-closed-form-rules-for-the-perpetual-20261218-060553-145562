@@ -1,0 +1,20 @@
+{
+  "long_b_over_vc_at_t_0.9": 2.0756860484646844,
+  "long_b_over_vc_at_t_0.95": 2.0313547795591997,
+  "long_b_over_vc_at_t_0.99": NaN,
+  "long_vc_times_g_Q_at_t_0.99": 0.013333333333333334,
+  "short_b_over_vc_at_t_0.9": 0.9793637531358654,
+  "short_b_over_vc_at_t_0.95": 0.9923699864670852,
+  "short_b_over_vc_at_t_0.99": 0.44552985059800426,
+  "short_vc_times_g_Q_at_t_0.99": 0.013333333333333334,
+  "long_b0_shift_coarse_to_fine_variance": 7.490736115686736e-05,
+  "long_coarse_grid_spacing": 0.0012,
+  "long_strike_shift_coarse_to_fine_vol_pts": 0.00683639659422397,
+  "long_strike_shift_truncation_vol_pts": 0.0,
+  "long_inception_percentile_fine": 87.11043217804657,
+  "short_b0_shift_coarse_to_fine_variance": 0.0005519861511989691,
+  "short_coarse_grid_spacing": 0.0012,
+  "short_strike_shift_coarse_to_fine_vol_pts": 0.06734538567575399,
+  "short_strike_shift_truncation_vol_pts": 1.4495071809506044e-11,
+  "short_inception_percentile_fine": 8.73939167074477
+}

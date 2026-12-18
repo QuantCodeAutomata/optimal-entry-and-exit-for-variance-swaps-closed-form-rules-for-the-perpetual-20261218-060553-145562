@@ -1,0 +1,18 @@
+{
+  "c_m_star_bp": 95.71428571428571,
+  "paper_c_m_star_bp": 96.0,
+  "c0_exercise_region_empty_bp": 24.285714285714292,
+  "paper_c0_exercise_region_empty_bp": 24.3,
+  "c0_enter_at_once_bp": 130.0,
+  "paper_c0_enter_at_once_bp": 130.0,
+  "exit_case_just_below_empty_boundary": "threshold_upper",
+  "exit_case_just_above_empty_boundary": "never",
+  "entry_case_just_below_enter_at_once": "upper",
+  "entry_case_just_above_enter_at_once": "at_once",
+  "theta_p": 0.028124999999999997,
+  "nu": 2.2499999999999996,
+  "varsigma": 79.99999999999999,
+  "max_abs_diff_closed_form_vs_shifted_d": 1.3877787807814457e-17,
+  "max_abs_diff_closed_form_vs_explicit_vi_d": 4.6293581133255435e-05,
+  "max_abs_diff_closed_form_vs_explicit_vi_b": 0.0001297517140231401
+}

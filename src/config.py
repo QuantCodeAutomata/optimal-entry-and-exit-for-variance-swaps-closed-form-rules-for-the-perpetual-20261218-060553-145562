@@ -86,6 +86,8 @@ EXP8_NV = 500  # coarse grid nodes (Section 8.3)
 EXP8_NT = 400  # coarse time steps (Section 8.3)
 EXP8_NV_FINE = 4000  # fine grid nodes (Section 8.3)
 EXP8_NT_FINE = 3200  # fine time steps (Section 8.3)
+EXP8_NV_SWEEP = 1000  # grid nodes for the lambda sweep (paper does not specify)
+EXP8_NT_SWEEP = 800  # time steps for the lambda sweep (paper does not specify)
 EXP8_VMAX = 0.6  # truncation level, variance units (paper does not specify)
 EXP8_LAMBDAS = (0.50, 0.40, 0.30, 0.25, 0.20, 0.15, 0.10, 0.05)  # |lambda| sweep (Section 8.3; grid not specified)
 

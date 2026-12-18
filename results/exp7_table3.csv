@@ -1,0 +1,9 @@
+c0_bp,exit_case,entry_case,entry_rate_pct,paper_entry_rate_pct,entry_pct,paper_entry_pct,unwind_rate_pct,paper_unwind_rate_pct,unwind_pct,paper_unwind_pct
+0,threshold_upper,upper,22.623281,22.62,94.752696,94.8,18.19984,18.2,12.385873,12.4
+10,threshold_upper,upper,22.291251,22.29,93.03898,93,17.890526,17.89,5.4650149,5.5
+20,threshold_upper,upper,21.901085,21.9,90.406712,90.4,17.524714,17.52,0.65390152,0.7
+25,never,upper,21.657492,21.66,88.355669,88.4,,,,
+50,never,upper,20.435425,20.44,71.679461,71.7,,,,
+75,never,upper,19.362537,19.36,46.150954,46.2,,,,
+100,never,upper,18.394905,18.39,17.613328,17.6,,,,
+130,never,at_once,,,,,,,,
