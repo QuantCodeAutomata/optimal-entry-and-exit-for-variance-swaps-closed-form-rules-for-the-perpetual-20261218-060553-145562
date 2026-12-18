@@ -1,0 +1,10 @@
+check,eps,lambda,value,holds,K
+sign(beta) = sign(-eps*lambda),1,-0.15,0.022641509,True,
+sign(beta) = sign(-eps*lambda),1,0.15,-0.025531915,True,
+sign(beta) = sign(-eps*lambda),-1,-0.15,-0.022641509,True,
+sign(beta) = sign(-eps*lambda),-1,0.15,0.025531915,True,
+lambda = 0: reward constant (beta = 0),-1,0,0,True,
+exit threshold independent of entry strike K,-1,-0.15,0.025900281,True,0.03
+exit threshold independent of entry strike K,-1,-0.15,0.025900281,True,0.06
+"beta>0, c_m >= delta*s_bar: immediate unwind",1,-0.15,0,True,
+"beta<0, h(0)<=0: never unwind",-1,-0.15,-0.50407547,True,

@@ -1,0 +1,8 @@
+case,eps,c_m_bp,beta,exit_case,entry_case,b_star,d_star,d_star_vi,d_vi_minus_closed_form,entry_rate_pct,entry_percentile,rho_positive_from,contact_strictly_smaller_than_rho_positive,J_smooth_fit_gap,exit_rate_pct,exit_percentile,rho_at_b_equals_minus_k,paper_d_star
+cross-check c_m=200bp,-1,200,-0.12189263,threshold_upper,upper,0.037920721,0.12161387,0.12164602,3.2156337e-05,27.230909,99.234834,0.097,True,2.6593745e-07,23.078191,53.124912,0,0.12161
+cross-check c_m=300bp,-1,300,-0.12189263,threshold_upper,upper,0.071421258,0.16744782,0.16753638,8.8555656e-05,29.256378,99.946505,0.1476,True,2.902149e-07,24.823956,89.06513,0,0.16745
+"7.9(i) empty exercise region, c_m > -delta*s_e",-1,50,-0.12189263,never,upper,,0.028101675,0.028158014,5.633992e-05,22.540897,34.931996,0,True,1.7721935e-07,,,,
+"7.9(i) empty exercise region, c_m <= -delta*s_e (enter at once)",-1,-20,-0.12189263,never,at_once,,,,,,,,,,,,,
+"7.9(ii) beta>0, c_m < -delta*s_e, rho(0+)>0 (lower entry set)",-1,-100,0.074052455,threshold_lower,lower,0.14268641,0.022624457,0.0227,7.5543037e-05,17.331207,24.264937,,,3.2780202e-07,21.964706,99.770505,0,
+"7.9(ii) beta>0, c_m < -delta*s_e, rho(0+)<=0 (never entered)",-1,-40,0.074052455,threshold_lower,never,0.040954183,,,,,,,,,18.115416,58.13882,0,
+"7.9(ii) beta>0, c_m >= -delta*s_e (never entered)",-1,0,0.074052455,threshold_lower,never,0.0070661804,,,,,,,,,16.63659,1.8881829,0,

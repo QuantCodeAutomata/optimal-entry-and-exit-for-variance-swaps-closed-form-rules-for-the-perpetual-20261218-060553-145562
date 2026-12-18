@@ -1,0 +1,11 @@
+quantity,setting,value,paper
+c_m* (short),base,0.0030377358,0.00304
+short exit rate %,c_m=0.0035,19.743867,19.7
+short exit rate %,c_m=0.008,23.570873,23.6
+long exit rate %,c_m=0,20.261525,20.3
+long exit percentile %,c_m=0,29.219864,29
+short exit rate %,lambda=-0.05,24.934682,24.9
+short exit percentile %,lambda=-0.05,99.085257,99
+short exit rate %,lambda=-0.15,20.29287,20.3
+short exit percentile %,lambda=-0.15,30.409677,30
+exercise region empty (1=yes),lambda=-0.23,1,1

@@ -1,0 +1,20 @@
+{
+  "long (c_m = 0)": {
+    "smooth_fit_slope_gap": -9.061761757633846e-08,
+    "payoff_slope": 0.022641509433962252,
+    "smooth_fit_slope_at_b": 0.02264146412673737,
+    "smooth_pasting_sign_changes_on_h_positive": 1,
+    "dM_identity_error": 2.2219649731258784e-10,
+    "dU_identity_error": 2.2174417857456774e-10,
+    "M_value_check": 1.0692302676776348
+  },
+  "short (c_m = 0.004)": {
+    "smooth_fit_slope_gap": -2.4775537524335256e-07,
+    "payoff_slope": -0.022641509433962252,
+    "smooth_fit_slope_at_b": -0.022641385557858537,
+    "smooth_pasting_sign_changes_on_h_positive": 1,
+    "dM_identity_error": 2.2219649731258784e-10,
+    "dU_identity_error": 2.2174417857456774e-10,
+    "M_value_check": 1.0692302676776348
+  }
+}
